@@ -1,10 +1,10 @@
 function TaskItem({ task, deleteTask, toggleTask }) {
 
   return (
-    <div className="border p-3 m-2 flex justify-between items-center">
+    <div className="border p-3 m-2 flex justify-between items-center bg-amber-200 ">
 
       <div>
-        <h3 className="text-lg">
+        <h3 className="text-3xl">
           {task.completed && "✔️ "} {task.title}
         </h3>
         <p>Priority: {task.priority}</p>

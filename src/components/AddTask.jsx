@@ -41,21 +41,21 @@ function AddTask({ addTask }) {
         placeholder="Task title"
         value={title}
         onChange={(e) => setTitle(e.target.value)}
-        className="border p-2 mr-2"
+        className="border p-2 mr-2 bg-amber-50"
       />
 
       <select
         value={priority}
         onChange={(e) => setPriority(e.target.value)}
-        className="border p-2 mr-2"
+        className="border p-2 mr-2 bg-fuchsia-500"
       >
-        <option value="">Priority</option>
+        <option className=""value="">Priority</option>
         <option>High</option>
         <option>Medium</option>
         <option>Low</option>
       </select>
 
-      <button className="bg-blue-500 text-white px-3 py-2">
+      <button className="bg-emerald-500 text-white px-3 py-2">
         Add Task
       </button>
 
