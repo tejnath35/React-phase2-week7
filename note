@@ -1,0 +1,12 @@
+side effects:
+
+1.a components can render intially before displaying the contents
+2.if the component is about to make an api request it should wait untill the intial rendering is completed
+3.if both intial rendering and api request happen together , it leads to unexpected bugs in the application
+
+use effecthook:
+-no dependency array - run after every render
+-empty array [] -runs once on mount
+-with dependencies -runs when dependencies change
+
++
